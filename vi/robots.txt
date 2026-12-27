@@ -1,0 +1,12 @@
+# OpenSEO's site audit crawls at most 50 pages per run. Keep it on the
+# English content pages: /vi/ repeats every page, and tag, author and archive
+# listings only link to pages it already reaches. Other crawlers are not
+# affected: this group names only OpenSEO's user agent.
+User-agent: OpenSEO-Audit
+Disallow: /vi/
+Disallow: /docs/tags/
+Disallow: /blog/tags/
+Disallow: /blog/authors/
+Disallow: /blog/archive
+
+Sitemap: https://www.tiktuzki.com/sitemap.xml
